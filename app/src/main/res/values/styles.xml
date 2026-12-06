@@ -1,0 +1,1 @@
+<resources><style name="Daywish" parent="@android:style/Theme.Material.Light.NoActionBar"><item name="android:windowBackground">#F5F4FC</item><item name="android:windowSplashScreenBackground">#F5F4FC</item><item name="android:colorAccent">#5041D7</item><item name="android:forceDarkAllowed">false</item></style></resources>
